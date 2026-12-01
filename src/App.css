@@ -1,0 +1,130 @@
+.section-center {
+    width: 90%;
+    max-width: 550px;
+    margin: 100px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.grocery-form h3 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+.form-control {
+    display: flex;
+}
+
+.grocery {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    background: #f1f5f8;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+    outline-color: #49a6e9;
+}
+
+.submit-btn {
+    background: #a5d5f8;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background: #49a6e9;
+    color: white;
+}
+
+.grocery-container {
+    margin-top: 30px;
+}
+
+.grocery-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.grocery-item:hover {
+    background: #f1f5f8;
+}
+
+.title {
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.btn-container {
+    display: flex;
+    gap: 12px;
+}
+
+.edit-btn,
+.delete-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.edit-btn {
+    color: #6be675;
+}
+
+.delete-btn {
+    color: #e66b6b;
+}
+
+.edit-btn:hover {
+    color: green;
+}
+
+.delete-btn:hover {
+    color: red;
+}
+
+.clear-btn {
+    display: block;
+    margin: 25px auto 0;
+    background: transparent;
+    border: none;
+    color: #e66b6b;
+    font-size: 16px;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.clear-btn:hover {
+    color: red;
+}
+
+.alert {
+    margin-bottom: 15px;
+    padding: 8px;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.alert-success {
+    color: #155724;
+    background: #d4edda;
+}
+
+.alert-danger {
+    color: #721c24;
+    background: #f8d7da;
+}

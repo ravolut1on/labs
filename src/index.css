@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f8;
+    color: #102a42;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+button,
+input {
+    font-family: inherit;
+}
